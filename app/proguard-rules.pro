@@ -1,0 +1,4 @@
+-keepattributes Signature
+-keep class com.google.gson.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
